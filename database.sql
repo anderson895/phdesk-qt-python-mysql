@@ -1,0 +1,8 @@
+CREATE DATABASE IF NOT EXISTS phdesk_db;
+USE phdesk_db;
+
+CREATE TABLE IF NOT EXISTS students (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(100),
+  course VARCHAR(50)
+);
